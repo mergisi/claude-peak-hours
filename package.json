@@ -1,0 +1,42 @@
+{
+  "name": "claude-peak-hours",
+  "version": "1.0.0",
+  "description": "Know when Claude Code is at peak capacity. CLI tool + Claude Code skill to optimize your usage timing.",
+  "main": "src/index.js",
+  "bin": {
+    "claude-peak": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node src/cli.js"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "anthropic",
+    "peak-hours",
+    "rate-limit",
+    "usage-limits",
+    "cli",
+    "developer-tools"
+  ],
+  "author": "mergisi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mergisi/claude-peak-hours.git"
+  },
+  "homepage": "https://github.com/mergisi/claude-peak-hours#readme",
+  "bugs": {
+    "url": "https://github.com/mergisi/claude-peak-hours/issues"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "src/",
+    "skill/",
+    "README.md",
+    "LICENSE"
+  ]
+}
